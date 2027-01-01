@@ -438,9 +438,9 @@ jobs:
           persist-credentials: false
 
       - name: Lint Markdown
-        uses: rvben/rumdl@cf01e14c3191e771caaaf2e3d79e2f3cc556453d # v0.3.8
+        uses: rvben/rumdl@ec57b427c50a43b08ecc898a5e269c0cbb991acf # v0.4.5
         with:
-          version: '0.3.8'
+          version: '0.4.5'
           report-type: annotations
 
   format-rust:
