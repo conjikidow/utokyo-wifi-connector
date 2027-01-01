@@ -190,7 +190,7 @@ jobs:
       - name: Validate Renovate config
         env:
           LOG_FORMAT: json
-          RENOVATE_VERSION: '45.57.3'
+          RENOVATE_VERSION: '45.58.1'
         run: |
           npx --package="renovate@${RENOVATE_VERSION}" --yes renovate-config-validator \
             --strict --no-global .github/renovate.json5 \
