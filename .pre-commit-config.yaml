@@ -93,7 +93,7 @@ repos:
         pass_filenames: false
 
   - repo: https://github.com/commitizen-tools/commitizen
-    rev: fb3d172721d67324b2b85cce07abe9caa3cea492  # frozen: v4.20.1
+    rev: 6f4a16cf29cd6b5b77ec0d83df5e4339a38595a1  # frozen: v4.21.3
     hooks:
       - id: commitizen
       - id: commitizen-branch
